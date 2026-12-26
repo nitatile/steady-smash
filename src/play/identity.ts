@@ -1,0 +1,10 @@
+export const GAME_NAME = "Steady Smash";
+export const TAGLINE = "Clear the desk before the next paper lands.";
+export const PLACE = "Reading room · Exam week";
+export const HOW = ["Drag across the board or use the arrow keys to slide your ruler. The ball serves by itself.","Break the papers. Stacked papers take two hits. Break more within a second and a half to build a mark multiplier, up to ×5.","Catch the falling notes. Miss three balls and the bell rings on your sitting."];
+export const SUBJECT = "Exam papers";
+export const SUBJECT_LABEL = "What to break";
+export const GAME_ID: string = "brick-breaker";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Break time";
+export const POWER_UPS = [{"name":"Extra time","text":"makes your ruler wider for eight seconds."},{"name":"Carbon copy","text":"adds a second ball."}];
